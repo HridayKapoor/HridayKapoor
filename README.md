@@ -2,7 +2,7 @@
 
 18-year-old student preparing for **JEE Advanced / BITSAT**, building at the intersection of **Electronics & IoT hardware**, **native macOS systems (Swift / Go)**, **self-hosted Linux / Raspberry Pi**, and **local AI tooling**.
 
-[hridayk.com](https://hridayk.com) · [YouTube (`@HridayJee`)](https://www.youtube.com/@HridayJee) · [Email](mailto:hi@hridayk.com)
+[hridayk.com](https://hridayk.com) · [YouTube (`@hridaykapoor18`)](https://www.youtube.com/@hridaykapoor18) · [X (`@hridaykapoor18`)](https://x.com/hridaykapoor18) · [Email](mailto:me@hridayk.com)
 
 ---
 
